@@ -16,14 +16,6 @@
   </p>
 </div>
 
-> [!IMPORTANT]
-> <div align="center" style="margin: 1.5rem 0;">
->  <h3>
->    ⌛ Currently working on <strong>Donezy</strong> – join the beta and share your feedback!
->  </h3>
-> </div>
-
-
 <div align="center">
   <h2>🛠️ Tech Stack</h2>
   <table>
