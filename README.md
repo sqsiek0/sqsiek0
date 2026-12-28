@@ -1,109 +1,82 @@
-<div align="center">
-  <h1>👋 Hi, I'm Klaudiusz</h1>
-  <p><strong>Mobile Developer | Flutter (BLoC) | Clean Architecture</strong></p>
+<h1 align="center">Hi, I'm Klaudiusz</h1>
 
+<p align="center">
+  Mobile developer from Mysłowice, Poland.<br>
+  I build Flutter apps at work. After hours I build developer tools and work with microcontrollers.
+</p>
 
-  <!-- Social badges -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/klaudiusz-kalinowski-26699b261/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:klaudiusz.kalinowski01@wp.pl">Email</a>
+</p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart%2Cfirebase%2Cpython%2Cts%2Cnodejs%2Cswift%2Cros%2Craspberrypi%2Cdocker&theme=dark">
+    <img src="https://skillicons.dev/icons?i=flutter%2Cdart%2Cfirebase%2Cpython%2Cts%2Cnodejs%2Cswift%2Cros%2Craspberrypi%2Cdocker&theme=light" alt="Flutter, Dart, Firebase, Python, TypeScript, Node.js, Swift, ROS, Raspberry Pi, Docker">
+  </picture>
+</p>
 
-  <p>
-    <a href="https://linkedin.com/in/klaudiusz-kalinowski" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-    </a>
-    <a href="mailto:klaudiusz.kalinowski01@wp.pl">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-    </a>
-  </p>
-</div>
+## Experience
 
-<div align="center">
-  <h2>🛠️ Tech Stack</h2>
-  <table>
-    <tr>
-      <th>Frontend</th>
-      <th>Backend</th>
-      <th>Tools &amp; Others</th>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white" alt="Dart"/><br/>
-        <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" alt="Flutter"/><br/>
-        <img src="https://img.shields.io/badge/Kotlin-0095D5?logo=kotlin&logoColor=white" alt="Kotlin"/><br/>
-        <img src="https://img.shields.io/badge/React%20Native-20232A?logo=react&logoColor=61DAFB" alt="React Native"/>
-      </td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"/><br/>
-        <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI"/><br/>
-        <img src="https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white" alt="Flask"/><br/>
-        <img src="https://img.shields.io/badge/SQL-003B57?logo=mysql&logoColor=white" alt="SQL"/><br/>
-        <img src="https://img.shields.io/badge/REST_API-000000?logo=swagger&logoColor=white" alt="REST API"/>
-      </td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker"/><br/>
-        <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git"/><br/>
-        <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white" alt="Figma"/><br/>
-        <img src="https://img.shields.io/badge/ROS2-22314F?logo=ros&logoColor=white" alt="ROS2"/><br/>
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black" alt="Firebase"/><br/>
-        <img src="https://img.shields.io/badge/MQTT-FF6600?logo=emqx&logoColor=white" alt="MQTT"/>
-      </td>
-    </tr>
-  </table>
-</div>
+### [Memory Squared](https://memory2.co)
 
+Mobile developer, 2025 to present
 
-## 🚀 Projects
+I'm the main developer of a meal planning app built in Flutter. I work on onboarding, payments and automated tests.
 
-<div align="center">
-  <table>
-    <tr>
-      <td valign="top" width="45%">
-        <h3>📝 Donezy</h3>
-        <p><em>AI-Powered Project Management App</em></p>
-        <ul>
-          <li>Flutter + BLoC, Clean Architecture</li>
-          <li>REST API, local database, push notifications</li>
-        </ul>
-      </td>
-      <td valign="top" width="45%">
-        <h3>🤖 Hexapod Robot</h3>
-        <p><em>Remotely controlled 6-servo robot</em></p>
-        <ul>
-          <li>Python + ROS2, multithreading</li>
-          <li>Control via MQTT + DigitalOcean Droplets</li>
-          <li>Mobile app built with Flutter</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="left">
-        <h3>📦 Other Projects</h3>
-        <ul>
-          <li><strong>ERP for Car-Sharing & MICE</strong> – Flutter, modular MVVM</li>
-          <li><strong>IoT-Ready Apps</strong> – Integration with external devices</li>
-        </ul>
-      </td>
-    </tr>
-  </table>
-</div>
+### Tech in Shot
 
+Mobile developer, 2023 to 2025
 
-## 🎓 Education
+I built mobile, desktop and web apps in Flutter, including an ERP app for car-sharing and event companies. I also led a team of two developers.
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="left">
-        <p><strong>Silesian University of Technology</strong> (2020–2024)<br/>
-        Automation & Robotics, B.Eng.</p>
-      </td>
-      <td align="left">
-        <p><strong>University of Silesia</strong> (2024–…)<br/>
-        Computer Science, M.Sc.</p>
-      </td>
-    </tr>
-  </table>
-</div>
+## Projects
 
-<!--
-**sqsiek0/sqsiek0** is a ✨ _special_ ✨ repository because its `README.md` appears on your GitHub profile.
--->
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://api.iconify.design/mdi/heart-pulse.svg?color=%23E5534B" width="20" height="20" alt=""> ECG compression
+
+My master's thesis. I tested whether compressing ECG data before sending it by radio saves energy. In every configuration I tested, it cost more energy than sending the raw data.
+
+`MicroPython` `STM32` `ESP32` `Pico`
+
+</td>
+<td width="50%" valign="top">
+
+### <img src="https://api.iconify.design/mdi/robot.svg?color=%238B7BE0" width="20" height="20" alt=""> [Hexapod](https://github.com/sqsiek0/HEXAPOD)
+
+A six-legged walking robot I built with friends at university. I added control from a phone.
+
+`Python` `ROS 2` `MQTT`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://api.iconify.design/mdi/test-tube.svg?color=%232DA44E" width="20" height="20" alt=""> [Mutamonkey](https://github.com/sqsiek0/mutamonkey)
+
+A tool that makes small changes to the code of a Garmin app and shows which ones its tests miss. Currently in beta.
+
+`TypeScript` `Node.js`
+
+</td>
+<td width="50%" valign="top">
+
+### <img src="https://api.iconify.design/mdi/watch.svg?color=%23E8762D" width="20" height="20" alt=""> [Ember Habits](https://apps.garmin.com/apps/c6b674f9-5aca-4c56-83fe-3096c3a17e9b)
+
+A habit tracker for Garmin watches with one-button check-in.
+
+`Monkey C` `Connect IQ`
+
+</td>
+</tr>
+</table>
+
+## Education
+
+- **M.Sc. in Computer Science**, University of Silesia, 2026
+- **B.Eng. in Automation and Robotics**, Silesian University of Technology, 2024
